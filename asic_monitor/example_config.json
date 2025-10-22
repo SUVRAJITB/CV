@@ -1,0 +1,29 @@
+{
+  "poll_interval": "30s",
+  "inactivity_threshold": "10m",
+  "hash_rate_floor": 50,
+  "telegram": {
+    "bot_token": "YOUR_BOT_TOKEN",
+    "chat_id": "CHAT_ID",
+    "notify_restarts": true,
+    "notify_status": false
+  },
+  "miners": [
+    {
+      "host": "192.168.0.101",
+      "name": "Rack-01-Slot-A",
+      "firmware": "auto",
+      "username": "admin",
+      "password": "admin",
+      "hash_rate_floor": 80
+    },
+    {
+      "host": "192.168.0.102",
+      "name": "Rack-01-Slot-B",
+      "firmware": "braiins",
+      "username": "admin",
+      "password": "password",
+      "hash_rate_floor": 75
+    }
+  ]
+}
